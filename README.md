@@ -1,6 +1,6 @@
 # 📊 Superstore Sales Performance & Customer RFM Segmentation Analysis
 
-> **Live Interactive Dashboard**: Silakan ganti dengan link GitHub Pages Anda
+> **Live Interactive Dashboard**: https://zedfoxcode666.github.io/Superstore-RFM-Analysis/
 
 ---
 
